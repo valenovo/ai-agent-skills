@@ -1,5 +1,7 @@
 # Baidu API Search Skill
 
+[同类 AI Agent Skills 合集仓库：valenovo/ai-agent-skills](https://github.com/valenovo/ai-agent-skills)
+
 简体中文 | [English](README.en.md)
 
 给 AI Agent 用的百度 API 搜索 Skill。它把百度 AI Search API 和百度百科 API 整理成一个“先拿来源、再让模型分析”的搜索流程，适合需要中文网页资料的 agent。
